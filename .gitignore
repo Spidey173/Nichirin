@@ -1,0 +1,55 @@
+# Environment files (never commit secrets or local credentials)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Private keys, certificates, and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Databases, Redis persistence, and local state artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.rdb
+*.aof
+appendonlydir/
+celerybeat-schedule*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+coverage/
+.vite/
+
+# Logs & temporary artifacts
+*.log
+*.tmp
+logs/
+tmp/
+Microsoft/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

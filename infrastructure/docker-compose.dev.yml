@@ -1,0 +1,7 @@
+# Local dev override: exposes PostgreSQL on 127.0.0.1:5433 for host backend dev.
+# Usage: docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d postgres
+
+services:
+  postgres:
+    ports:
+      - "127.0.0.1:${POSTGRES_HOST_PORT:-5433}:5432"

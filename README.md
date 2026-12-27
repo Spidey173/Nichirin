@@ -2,6 +2,8 @@
 
 **GitHub Pull Request Security Scanner & Local AI Code Review Platform**
 
+- **Live Demo:** [https://nichirin17.vercel.app/](https://nichirin17.vercel.app/) *(includes 1-click Demo Account login)*
+
 Nichirin AI combines **Bandit static AST security scanning** with **local Ollama LLM code review** (with a deterministic static fallback when Ollama is offline) to analyze Python pull requests, score risk (`P0–P4`), and optionally publish review summaries back to GitHub.
 
 ## Key Features
